@@ -1,0 +1,6 @@
+{
+  "name": "erlc-relay",
+  "type": "module",
+  "scripts": { "start": "node erlc-relay.mjs" },
+  "engines": { "node": ">=18" }
+}
